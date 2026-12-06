@@ -1,0 +1,13 @@
+src/adas_top.v
+src/pixel_threshold.v
+src/line_pixel_counter.v
+src/lane_boundry_detector.v
+src/lane_departure.v
+src/collision_warning.v
+src/adas_fsm.v
+src/spi_slave_rx.v
+src/pixel_coordinate_generator.v
+src/command_decoder.v
+src/status_register.v
+src/spi_slave_tx.v
+sim/adas_top_tb.v

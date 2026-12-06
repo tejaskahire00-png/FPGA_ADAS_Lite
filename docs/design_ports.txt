@@ -1,0 +1,16 @@
+module adas_top
+input [0:0] clk
+input [0:0] reset_n
+input [0:0] spi_sck
+input [0:0] spi_cs_n
+input [0:0] spi_mosi
+output [0:0] spi_miso
+output [0:0] spi_miso_oe
+output [0:0] clk_en
+output [0:0] pll_en
+output [5:0] pll_refdiv
+output [11:0] pll_fbdiv
+output [2:0] pll_postdiv1
+output [2:0] pll_postdiv2
+output [0:0] pll_bypass
+output [0:0] pll_clk_selection

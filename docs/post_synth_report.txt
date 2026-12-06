@@ -1,0 +1,24 @@
+
+4. Printing statistics.
+
+=== adas_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      589 wires
+     1039 wire bits
+      589 public wires
+     1039 public wire bits
+       15 ports
+       35 port bits
+      485 cells
+       27   CARRY4
+      228   FDCE
+        5   FDPE
+       13   INV
+       59   LUT2
+       18   LUT3
+       41   LUT4
+       53   LUT5
+       41   LUT6
+

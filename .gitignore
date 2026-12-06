@@ -1,0 +1,39 @@
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Simulation output files
+*.vcd
+*.fst
+*.vvp
+*.lxt
+*.lxt2
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.log
+original_duplicate_testbenches/
+
+# Generated FPGA build output
+ffpga/build/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Credentials and private configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Duplicate FPGA bitstream
+/firmware/adas_lite.bin
